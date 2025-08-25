@@ -1,0 +1,26 @@
+{
+  "contributors": [
+    {
+      "type": "Instructor",
+      "name": "George Sutphin",
+      "orcid": "0000-0002-3659-4678"
+    },
+    {
+      "type": "Instructor",
+      "name": "Andrew Paek"
+    }
+  ],
+  "creators": [
+    {
+      "name": "George Sutphin",
+      "orcid": "0000-0002-3659-4678"
+    },
+    {
+      "type": "Instructor",
+      "name": "Andrew Paek"
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0"
+  }
+}
